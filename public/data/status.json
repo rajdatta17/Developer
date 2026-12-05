@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T22:32:07.071Z",
+  "generatedAt": "2026-12-05T07:52:49.665Z",
   "source": {
     "id": "daybreak-deterministic",
     "name": "Daybreak deterministic briefing",
@@ -12,20 +12,20 @@
     {
       "provider": "open-meteo",
       "state": "ok",
-      "lastAttemptAt": "2026-12-04T22:32:07.071Z",
-      "lastSuccessfulAt": "2026-12-04T22:32:07.071Z"
+      "lastAttemptAt": "2026-12-05T07:52:49.665Z",
+      "lastSuccessfulAt": "2026-12-05T07:52:49.665Z"
     },
     {
       "provider": "mock-cricket",
       "state": "ok",
-      "lastAttemptAt": "2026-12-04T22:32:07.071Z",
-      "lastSuccessfulAt": "2026-12-04T22:32:07.071Z"
+      "lastAttemptAt": "2026-12-05T07:52:49.665Z",
+      "lastSuccessfulAt": "2026-12-05T07:52:49.665Z"
     },
     {
       "provider": "mock-football",
       "state": "ok",
-      "lastAttemptAt": "2026-12-04T22:32:07.071Z",
-      "lastSuccessfulAt": "2026-12-04T22:32:07.071Z"
+      "lastAttemptAt": "2026-12-05T07:52:49.665Z",
+      "lastSuccessfulAt": "2026-12-05T07:52:49.665Z"
     }
   ]
 }
