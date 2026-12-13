@@ -1,31 +1,32 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T05:58:57.201Z",
+  "generatedAt": "2026-12-13T21:44:01.881Z",
   "source": {
     "id": "daybreak-deterministic",
     "name": "Daybreak deterministic briefing",
     "url": "https://github.com/",
     "attribution": "Generated locally from attributed normalized sources"
   },
-  "overall": "ok",
+  "overall": "degraded",
   "items": [
     {
       "provider": "open-meteo",
-      "state": "ok",
-      "lastAttemptAt": "2026-12-13T05:58:57.201Z",
-      "lastSuccessfulAt": "2026-12-13T05:58:57.201Z"
+      "state": "failed",
+      "lastAttemptAt": "2026-12-13T21:44:01.881Z",
+      "lastSuccessfulAt": "2026-12-13T05:58:57.201Z",
+      "message": "Open-Meteo request failed with 429 Too Many Requests"
     },
     {
       "provider": "mock-cricket",
       "state": "ok",
-      "lastAttemptAt": "2026-12-13T05:58:57.201Z",
-      "lastSuccessfulAt": "2026-12-13T05:58:57.201Z"
+      "lastAttemptAt": "2026-12-13T21:44:01.881Z",
+      "lastSuccessfulAt": "2026-12-13T21:44:01.881Z"
     },
     {
       "provider": "mock-football",
       "state": "ok",
-      "lastAttemptAt": "2026-12-13T05:58:57.201Z",
-      "lastSuccessfulAt": "2026-12-13T05:58:57.201Z"
+      "lastAttemptAt": "2026-12-13T21:44:01.881Z",
+      "lastSuccessfulAt": "2026-12-13T21:44:01.881Z"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "generatedAt": "2026-12-13T05:58:57.201Z",
-  "lastAttemptAt": "2026-12-13T05:58:57.201Z",
+  "lastAttemptAt": "2026-12-13T21:44:01.881Z",
   "source": {
     "id": "open-meteo",
     "name": "Open-Meteo",
@@ -9,11 +9,17 @@
     "attribution": "Weather data by Open-Meteo"
   },
   "freshness": {
-    "status": "fresh",
+    "status": "expired",
     "lastSuccessfulAt": "2026-12-13T05:58:57.201Z",
-    "ageMinutes": 0,
+    "ageMinutes": 945.1,
     "staleAfterMinutes": 240,
     "expiresAfterMinutes": 720
+  },
+  "error": {
+    "code": "PROVIDER_REFRESH_FAILED",
+    "message": "Open-Meteo request failed with 429 Too Many Requests",
+    "occurredAt": "2026-12-13T21:44:01.881Z",
+    "retryable": true
   },
   "weather": {
     "location": {
