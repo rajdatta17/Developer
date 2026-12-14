@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T05:58:57.201Z",
-  "lastAttemptAt": "2026-12-13T21:44:01.881Z",
+  "generatedAt": "2026-12-14T14:14:52.785Z",
+  "lastAttemptAt": "2026-12-14T14:14:52.785Z",
   "source": {
     "id": "open-meteo",
     "name": "Open-Meteo",
@@ -9,17 +9,11 @@
     "attribution": "Weather data by Open-Meteo"
   },
   "freshness": {
-    "status": "expired",
-    "lastSuccessfulAt": "2026-12-13T05:58:57.201Z",
-    "ageMinutes": 945.1,
+    "status": "fresh",
+    "lastSuccessfulAt": "2026-12-14T14:14:52.785Z",
+    "ageMinutes": 0,
     "staleAfterMinutes": 240,
     "expiresAfterMinutes": 720
-  },
-  "error": {
-    "code": "PROVIDER_REFRESH_FAILED",
-    "message": "Open-Meteo request failed with 429 Too Many Requests",
-    "occurredAt": "2026-12-13T21:44:01.881Z",
-    "retryable": true
   },
   "weather": {
     "location": {
@@ -29,42 +23,29 @@
       "timezone": "America/New_York"
     },
     "current": {
-      "observedAt": "2026-12-13T05:45:00.000Z",
-      "temperatureC": 2.2,
-      "feelsLikeC": -1.6,
-      "highC": 11.5,
-      "lowC": 1,
-      "precipitationProbability": 3,
-      "windSpeedKph": 8.7,
-      "windDirectionDegrees": 236,
+      "observedAt": "2026-12-14T14:00:00.000Z",
+      "temperatureC": 14.9,
+      "feelsLikeC": 13.1,
+      "highC": 17.3,
+      "lowC": 8.2,
+      "precipitationProbability": 97,
+      "windSpeedKph": 15.5,
+      "windDirectionDegrees": 159,
       "condition": {
         "code": 3,
         "label": "Overcast",
         "icon": "cloudy"
       },
-      "sunrise": "2026-12-13T12:11:00.000Z",
-      "sunset": "2026-12-13T21:28:00.000Z",
-      "isDay": false
+      "sunrise": "2026-12-14T12:12:00.000Z",
+      "sunset": "2026-12-14T21:29:00.000Z",
+      "isDay": true
     },
     "forecast": [
       {
-        "date": "2026-12-13",
-        "highC": 11.5,
-        "lowC": 1,
-        "precipitationProbability": 3,
-        "condition": {
-          "code": 3,
-          "label": "Overcast",
-          "icon": "cloudy"
-        },
-        "sunrise": "2026-12-13T12:11:00.000Z",
-        "sunset": "2026-12-13T21:28:00.000Z"
-      },
-      {
         "date": "2026-12-14",
-        "highC": 15.1,
-        "lowC": 5,
-        "precipitationProbability": 100,
+        "highC": 17.3,
+        "lowC": 8.2,
+        "precipitationProbability": 97,
         "condition": {
           "code": 63,
           "label": "Rain",
@@ -75,48 +56,48 @@
       },
       {
         "date": "2026-12-15",
-        "highC": 15.4,
-        "lowC": 10.7,
-        "precipitationProbability": 100,
+        "highC": 17,
+        "lowC": 11.8,
+        "precipitationProbability": 84,
         "condition": {
-          "code": 51,
-          "label": "Drizzle",
-          "icon": "drizzle"
+          "code": 65,
+          "label": "Rain",
+          "icon": "rain"
         },
         "sunrise": "2026-12-15T12:12:00.000Z",
         "sunset": "2026-12-15T21:29:00.000Z"
       },
       {
         "date": "2026-12-16",
-        "highC": 10.7,
-        "lowC": 3.4,
-        "precipitationProbability": 59,
+        "highC": 11.8,
+        "lowC": 3.1,
+        "precipitationProbability": 84,
         "condition": {
-          "code": 53,
-          "label": "Drizzle",
-          "icon": "drizzle"
+          "code": 61,
+          "label": "Rain",
+          "icon": "rain"
         },
         "sunrise": "2026-12-16T12:13:00.000Z",
         "sunset": "2026-12-16T21:29:00.000Z"
       },
       {
         "date": "2026-12-17",
-        "highC": 6.7,
-        "lowC": 2.9,
-        "precipitationProbability": 5,
+        "highC": 6,
+        "lowC": 2.6,
+        "precipitationProbability": 6,
         "condition": {
-          "code": 2,
-          "label": "Partly cloudy",
-          "icon": "partly-cloudy"
+          "code": 3,
+          "label": "Overcast",
+          "icon": "cloudy"
         },
         "sunrise": "2026-12-17T12:14:00.000Z",
         "sunset": "2026-12-17T21:30:00.000Z"
       },
       {
         "date": "2026-12-18",
-        "highC": 7.8,
-        "lowC": 4.4,
-        "precipitationProbability": 11,
+        "highC": 7.2,
+        "lowC": 4,
+        "precipitationProbability": 8,
         "condition": {
           "code": 3,
           "label": "Overcast",
@@ -124,6 +105,19 @@
         },
         "sunrise": "2026-12-18T12:14:00.000Z",
         "sunset": "2026-12-18T21:30:00.000Z"
+      },
+      {
+        "date": "2026-12-19",
+        "highC": 5.8,
+        "lowC": 2.1,
+        "precipitationProbability": 3,
+        "condition": {
+          "code": 3,
+          "label": "Overcast",
+          "icon": "cloudy"
+        },
+        "sunrise": "2026-12-19T12:15:00.000Z",
+        "sunset": "2026-12-19T21:30:00.000Z"
       }
     ]
   }

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T21:44:01.881Z",
-  "lastAttemptAt": "2026-12-13T21:44:01.881Z",
+  "generatedAt": "2026-12-14T14:14:52.785Z",
+  "lastAttemptAt": "2026-12-14T14:14:52.785Z",
   "source": {
     "id": "daybreak-deterministic",
     "name": "Daybreak deterministic briefing",
@@ -9,18 +9,17 @@
     "attribution": "Generated locally from attributed normalized sources"
   },
   "freshness": {
-    "status": "stale",
-    "lastSuccessfulAt": "2026-12-13T21:44:01.881Z",
+    "status": "fresh",
+    "lastSuccessfulAt": "2026-12-14T14:14:52.785Z",
     "ageMinutes": 0,
     "staleAfterMinutes": 180,
     "expiresAfterMinutes": 720
   },
   "briefing": {
     "sentences": [
-      "Current weather data is unavailable, so no conditions have been inferred.",
+      "Overcast conditions lead the day in New York, with a high near 17°C and a 97% chance of precipitation.",
       "India and England are live in International Test — demonstration feed at 286/6–247; lunch, day two.",
-      "Arsenal and Liverpool are next up in Premier League — demonstration feed; kickoff at 3:00 pm et.",
-      "Freshness is limited for weather; timestamps are shown before older details are used."
+      "Arsenal and Liverpool are next up in Premier League — demonstration feed; kickoff at 3:00 pm et."
     ],
     "worthKnowing": [
       {
@@ -54,18 +53,18 @@
     "inputs": [
       {
         "topic": "weather",
-        "freshness": "expired",
-        "generatedAt": "2026-12-13T05:58:57.201Z"
+        "freshness": "fresh",
+        "generatedAt": "2026-12-14T14:14:52.785Z"
       },
       {
         "topic": "cricket",
         "freshness": "fresh",
-        "generatedAt": "2026-12-13T21:44:01.881Z"
+        "generatedAt": "2026-12-14T14:14:52.785Z"
       },
       {
         "topic": "football",
         "freshness": "fresh",
-        "generatedAt": "2026-12-13T21:44:01.881Z"
+        "generatedAt": "2026-12-14T14:14:52.785Z"
       }
     ]
   }
