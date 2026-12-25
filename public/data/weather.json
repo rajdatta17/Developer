@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T01:22:33.005Z",
-  "lastAttemptAt": "2026-12-25T01:22:33.005Z",
+  "generatedAt": "2026-12-25T10:40:11.162Z",
+  "lastAttemptAt": "2026-12-25T10:40:11.162Z",
   "source": {
     "id": "open-meteo",
     "name": "Open-Meteo",
@@ -10,7 +10,7 @@
   },
   "freshness": {
     "status": "fresh",
-    "lastSuccessfulAt": "2026-12-25T01:22:33.005Z",
+    "lastSuccessfulAt": "2026-12-25T10:40:11.162Z",
     "ageMinutes": 0,
     "staleAfterMinutes": 240,
     "expiresAfterMinutes": 720
@@ -23,55 +23,42 @@
       "timezone": "America/New_York"
     },
     "current": {
-      "observedAt": "2026-12-25T01:15:00.000Z",
-      "temperatureC": 16.3,
-      "feelsLikeC": 16.1,
-      "highC": 17,
-      "lowC": 15.1,
-      "precipitationProbability": 100,
-      "windSpeedKph": 14.2,
-      "windDirectionDegrees": 174,
+      "observedAt": "2026-12-25T10:30:00.000Z",
+      "temperatureC": 5.7,
+      "feelsLikeC": 1.1,
+      "highC": 13.9,
+      "lowC": -0.2,
+      "precipitationProbability": 99,
+      "windSpeedKph": 22.2,
+      "windDirectionDegrees": 298,
       "condition": {
-        "code": 55,
+        "code": 51,
         "label": "Drizzle",
         "icon": "drizzle"
       },
-      "sunrise": "2026-12-24T12:17:00.000Z",
-      "sunset": "2026-12-24T21:33:00.000Z",
+      "sunrise": "2026-12-25T12:18:00.000Z",
+      "sunset": "2026-12-25T21:34:00.000Z",
       "isDay": false
     },
     "forecast": [
       {
-        "date": "2026-12-24",
-        "highC": 17,
-        "lowC": 15.1,
-        "precipitationProbability": 100,
-        "condition": {
-          "code": 65,
-          "label": "Rain",
-          "icon": "rain"
-        },
-        "sunrise": "2026-12-24T12:17:00.000Z",
-        "sunset": "2026-12-24T21:33:00.000Z"
-      },
-      {
         "date": "2026-12-25",
-        "highC": 15.3,
-        "lowC": 0.1,
+        "highC": 13.9,
+        "lowC": -0.2,
         "precipitationProbability": 99,
         "condition": {
-          "code": 71,
-          "label": "Snow",
-          "icon": "snow"
+          "code": 61,
+          "label": "Rain",
+          "icon": "rain"
         },
         "sunrise": "2026-12-25T12:18:00.000Z",
         "sunset": "2026-12-25T21:34:00.000Z"
       },
       {
         "date": "2026-12-26",
-        "highC": 7.3,
+        "highC": 6,
         "lowC": -0.1,
-        "precipitationProbability": 1,
+        "precipitationProbability": 2,
         "condition": {
           "code": 3,
           "label": "Overcast",
@@ -82,11 +69,11 @@
       },
       {
         "date": "2026-12-27",
-        "highC": 7.2,
+        "highC": 7.4,
         "lowC": 4.3,
-        "precipitationProbability": 52,
+        "precipitationProbability": 91,
         "condition": {
-          "code": 63,
+          "code": 80,
           "label": "Rain",
           "icon": "rain"
         },
@@ -95,11 +82,11 @@
       },
       {
         "date": "2026-12-28",
-        "highC": 6.3,
-        "lowC": 2.7,
-        "precipitationProbability": 68,
+        "highC": 8.3,
+        "lowC": 3.6,
+        "precipitationProbability": 91,
         "condition": {
-          "code": 61,
+          "code": 82,
           "label": "Rain",
           "icon": "rain"
         },
@@ -108,9 +95,9 @@
       },
       {
         "date": "2026-12-29",
-        "highC": 5.5,
-        "lowC": 1.1,
-        "precipitationProbability": 15,
+        "highC": 5.7,
+        "lowC": 2.1,
+        "precipitationProbability": 8,
         "condition": {
           "code": 3,
           "label": "Overcast",
@@ -118,6 +105,19 @@
         },
         "sunrise": "2026-12-29T12:19:00.000Z",
         "sunset": "2026-12-29T21:36:00.000Z"
+      },
+      {
+        "date": "2026-12-30",
+        "highC": 3.5,
+        "lowC": 0,
+        "precipitationProbability": 6,
+        "condition": {
+          "code": 3,
+          "label": "Overcast",
+          "icon": "cloudy"
+        },
+        "sunrise": "2026-12-30T12:19:00.000Z",
+        "sunset": "2026-12-30T21:37:00.000Z"
       }
     ]
   }
