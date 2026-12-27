@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T21:54:42.430Z",
-  "lastAttemptAt": "2026-12-26T21:54:42.430Z",
+  "generatedAt": "2026-12-27T05:51:24.521Z",
+  "lastAttemptAt": "2026-12-27T05:51:24.521Z",
   "source": {
     "id": "open-meteo",
     "name": "Open-Meteo",
@@ -10,7 +10,7 @@
   },
   "freshness": {
     "status": "fresh",
-    "lastSuccessfulAt": "2026-12-26T21:54:42.430Z",
+    "lastSuccessfulAt": "2026-12-27T05:51:24.521Z",
     "ageMinutes": 0,
     "staleAfterMinutes": 240,
     "expiresAfterMinutes": 720
@@ -23,42 +23,29 @@
       "timezone": "America/New_York"
     },
     "current": {
-      "observedAt": "2026-12-26T21:45:00.000Z",
-      "temperatureC": 4.4,
-      "feelsLikeC": -0.4,
-      "highC": 7.4,
-      "lowC": -0.4,
-      "precipitationProbability": 1,
-      "windSpeedKph": 13.9,
-      "windDirectionDegrees": 231,
+      "observedAt": "2026-12-27T05:45:00.000Z",
+      "temperatureC": 2.2,
+      "feelsLikeC": -1.6,
+      "highC": 8.3,
+      "lowC": 1,
+      "precipitationProbability": 12,
+      "windSpeedKph": 9,
+      "windDirectionDegrees": 248,
       "condition": {
-        "code": 1,
-        "label": "Partly cloudy",
-        "icon": "partly-cloudy"
+        "code": 3,
+        "label": "Overcast",
+        "icon": "cloudy"
       },
-      "sunrise": "2026-12-26T12:18:00.000Z",
-      "sunset": "2026-12-26T21:34:00.000Z",
+      "sunrise": "2026-12-27T12:18:00.000Z",
+      "sunset": "2026-12-27T21:35:00.000Z",
       "isDay": false
     },
     "forecast": [
       {
-        "date": "2026-12-26",
-        "highC": 7.4,
-        "lowC": -0.4,
-        "precipitationProbability": 1,
-        "condition": {
-          "code": 3,
-          "label": "Overcast",
-          "icon": "cloudy"
-        },
-        "sunrise": "2026-12-26T12:18:00.000Z",
-        "sunset": "2026-12-26T21:34:00.000Z"
-      },
-      {
         "date": "2026-12-27",
-        "highC": 7.8,
-        "lowC": 0.2,
-        "precipitationProbability": 10,
+        "highC": 8.3,
+        "lowC": 1,
+        "precipitationProbability": 12,
         "condition": {
           "code": 3,
           "label": "Overcast",
@@ -69,11 +56,11 @@
       },
       {
         "date": "2026-12-28",
-        "highC": 8.4,
-        "lowC": 4.6,
+        "highC": 7.3,
+        "lowC": 4.5,
         "precipitationProbability": 100,
         "condition": {
-          "code": 63,
+          "code": 65,
           "label": "Rain",
           "icon": "rain"
         },
@@ -82,11 +69,11 @@
       },
       {
         "date": "2026-12-29",
-        "highC": 6.2,
-        "lowC": 3.6,
-        "precipitationProbability": 68,
+        "highC": 6.5,
+        "lowC": 4.3,
+        "precipitationProbability": 74,
         "condition": {
-          "code": 53,
+          "code": 51,
           "label": "Drizzle",
           "icon": "drizzle"
         },
@@ -95,9 +82,9 @@
       },
       {
         "date": "2026-12-30",
-        "highC": 5.5,
-        "lowC": 2.6,
-        "precipitationProbability": 7,
+        "highC": 5.6,
+        "lowC": 2.3,
+        "precipitationProbability": 10,
         "condition": {
           "code": 51,
           "label": "Drizzle",
@@ -108,16 +95,29 @@
       },
       {
         "date": "2026-12-31",
-        "highC": 7,
-        "lowC": 2.1,
+        "highC": 7.6,
+        "lowC": 1.6,
         "precipitationProbability": 0,
+        "condition": {
+          "code": 2,
+          "label": "Partly cloudy",
+          "icon": "partly-cloudy"
+        },
+        "sunrise": "2026-12-31T12:19:00.000Z",
+        "sunset": "2026-12-31T21:38:00.000Z"
+      },
+      {
+        "date": "2027-01-01",
+        "highC": 7.6,
+        "lowC": 2.9,
+        "precipitationProbability": 3,
         "condition": {
           "code": 3,
           "label": "Overcast",
           "icon": "cloudy"
         },
-        "sunrise": "2026-12-31T12:19:00.000Z",
-        "sunset": "2026-12-31T21:38:00.000Z"
+        "sunrise": "2027-01-01T12:19:00.000Z",
+        "sunset": "2027-01-01T21:39:00.000Z"
       }
     ]
   }
