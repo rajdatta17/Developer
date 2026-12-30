@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T23:43:09.554Z",
-  "lastAttemptAt": "2026-12-29T23:43:09.554Z",
+  "generatedAt": "2026-12-30T06:36:17.118Z",
+  "lastAttemptAt": "2026-12-30T06:36:17.118Z",
   "source": {
     "id": "open-meteo",
     "name": "Open-Meteo",
@@ -10,7 +10,7 @@
   },
   "freshness": {
     "status": "fresh",
-    "lastSuccessfulAt": "2026-12-29T23:43:09.554Z",
+    "lastSuccessfulAt": "2026-12-30T06:36:17.118Z",
     "ageMinutes": 0,
     "staleAfterMinutes": 240,
     "expiresAfterMinutes": 720
@@ -23,54 +23,41 @@
       "timezone": "America/New_York"
     },
     "current": {
-      "observedAt": "2026-12-29T23:30:00.000Z",
-      "temperatureC": 4.4,
-      "feelsLikeC": 0.8,
-      "highC": 6.8,
-      "lowC": 2.8,
-      "precipitationProbability": 35,
-      "windSpeedKph": 11.3,
-      "windDirectionDegrees": 337,
+      "observedAt": "2026-12-30T06:30:00.000Z",
+      "temperatureC": 3.3,
+      "feelsLikeC": 0,
+      "highC": 5,
+      "lowC": -0.1,
+      "precipitationProbability": 86,
+      "windSpeedKph": 9.7,
+      "windDirectionDegrees": 333,
       "condition": {
-        "code": 2,
-        "label": "Partly cloudy",
-        "icon": "partly-cloudy"
+        "code": 3,
+        "label": "Overcast",
+        "icon": "cloudy"
       },
-      "sunrise": "2026-12-29T12:19:00.000Z",
-      "sunset": "2026-12-29T21:36:00.000Z",
+      "sunrise": "2026-12-30T12:19:00.000Z",
+      "sunset": "2026-12-30T21:37:00.000Z",
       "isDay": false
     },
     "forecast": [
       {
-        "date": "2026-12-29",
-        "highC": 6.8,
-        "lowC": 2.8,
-        "precipitationProbability": 35,
-        "condition": {
-          "code": 53,
-          "label": "Drizzle",
-          "icon": "drizzle"
-        },
-        "sunrise": "2026-12-29T12:19:00.000Z",
-        "sunset": "2026-12-29T21:36:00.000Z"
-      },
-      {
         "date": "2026-12-30",
-        "highC": 4.4,
-        "lowC": -0.2,
-        "precipitationProbability": 65,
+        "highC": 5,
+        "lowC": -0.1,
+        "precipitationProbability": 86,
         "condition": {
-          "code": 51,
-          "label": "Drizzle",
-          "icon": "drizzle"
+          "code": 75,
+          "label": "Snow",
+          "icon": "snow"
         },
         "sunrise": "2026-12-30T12:19:00.000Z",
         "sunset": "2026-12-30T21:37:00.000Z"
       },
       {
         "date": "2026-12-31",
-        "highC": 7.5,
-        "lowC": -0.2,
+        "highC": 6.4,
+        "lowC": -0.6,
         "precipitationProbability": 0,
         "condition": {
           "code": 3,
@@ -82,9 +69,9 @@
       },
       {
         "date": "2027-01-01",
-        "highC": 7.3,
+        "highC": 7.6,
         "lowC": 2.2,
-        "precipitationProbability": 3,
+        "precipitationProbability": 6,
         "condition": {
           "code": 3,
           "label": "Overcast",
@@ -95,11 +82,11 @@
       },
       {
         "date": "2027-01-02",
-        "highC": 4.3,
-        "lowC": 2.3,
-        "precipitationProbability": 19,
+        "highC": 4.6,
+        "lowC": 1.4,
+        "precipitationProbability": 23,
         "condition": {
-          "code": 85,
+          "code": 71,
           "label": "Snow",
           "icon": "snow"
         },
@@ -108,16 +95,29 @@
       },
       {
         "date": "2027-01-03",
-        "highC": 4.9,
-        "lowC": 0.9,
-        "precipitationProbability": 11,
+        "highC": 4.7,
+        "lowC": 0,
+        "precipitationProbability": 16,
+        "condition": {
+          "code": 2,
+          "label": "Partly cloudy",
+          "icon": "partly-cloudy"
+        },
+        "sunrise": "2027-01-03T12:20:00.000Z",
+        "sunset": "2027-01-03T21:40:00.000Z"
+      },
+      {
+        "date": "2027-01-04",
+        "highC": 3.8,
+        "lowC": -0.6,
+        "precipitationProbability": 15,
         "condition": {
           "code": 3,
           "label": "Overcast",
           "icon": "cloudy"
         },
-        "sunrise": "2027-01-03T12:20:00.000Z",
-        "sunset": "2027-01-03T21:40:00.000Z"
+        "sunrise": "2027-01-04T12:20:00.000Z",
+        "sunset": "2027-01-04T21:41:00.000Z"
       }
     ]
   }
