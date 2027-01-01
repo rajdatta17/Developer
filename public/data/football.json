@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T17:29:34.546Z",
-  "lastAttemptAt": "2027-01-01T17:29:34.546Z",
+  "generatedAt": "2027-01-01T23:44:03.374Z",
+  "lastAttemptAt": "2027-01-01T23:44:03.374Z",
   "source": {
     "id": "mock-football",
     "name": "Daybreak Football Demo",
@@ -10,7 +10,7 @@
   },
   "freshness": {
     "status": "fresh",
-    "lastSuccessfulAt": "2027-01-01T17:29:34.546Z",
+    "lastSuccessfulAt": "2027-01-01T23:44:03.374Z",
     "ageMinutes": 0,
     "staleAfterMinutes": 180,
     "expiresAfterMinutes": 720
