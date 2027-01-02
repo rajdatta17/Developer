@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T23:44:03.374Z",
-  "lastAttemptAt": "2027-01-01T23:44:03.374Z",
+  "generatedAt": "2027-01-02T06:28:45.230Z",
+  "lastAttemptAt": "2027-01-02T06:28:45.230Z",
   "source": {
     "id": "open-meteo",
     "name": "Open-Meteo",
@@ -10,7 +10,7 @@
   },
   "freshness": {
     "status": "fresh",
-    "lastSuccessfulAt": "2027-01-01T23:44:03.374Z",
+    "lastSuccessfulAt": "2027-01-02T06:28:45.230Z",
     "ageMinutes": 0,
     "staleAfterMinutes": 240,
     "expiresAfterMinutes": 720
@@ -23,54 +23,41 @@
       "timezone": "America/New_York"
     },
     "current": {
-      "observedAt": "2027-01-01T23:30:00.000Z",
-      "temperatureC": 2.5,
-      "feelsLikeC": -1,
-      "highC": 6.7,
-      "lowC": -1.5,
-      "precipitationProbability": 3,
-      "windSpeedKph": 5.2,
-      "windDirectionDegrees": 183,
+      "observedAt": "2027-01-02T06:15:00.000Z",
+      "temperatureC": 0.3,
+      "feelsLikeC": -2.6,
+      "highC": 3.6,
+      "lowC": -0.9,
+      "precipitationProbability": 21,
+      "windSpeedKph": 3.2,
+      "windDirectionDegrees": 78,
       "condition": {
-        "code": 0,
-        "label": "Clear",
-        "icon": "clear"
+        "code": 3,
+        "label": "Overcast",
+        "icon": "cloudy"
       },
-      "sunrise": "2027-01-01T12:19:00.000Z",
-      "sunset": "2027-01-01T21:39:00.000Z",
+      "sunrise": "2027-01-02T12:19:00.000Z",
+      "sunset": "2027-01-02T21:39:00.000Z",
       "isDay": false
     },
     "forecast": [
       {
-        "date": "2027-01-01",
-        "highC": 6.7,
-        "lowC": -1.5,
-        "precipitationProbability": 3,
+        "date": "2027-01-02",
+        "highC": 3.6,
+        "lowC": -0.9,
+        "precipitationProbability": 21,
         "condition": {
           "code": 3,
           "label": "Overcast",
           "icon": "cloudy"
-        },
-        "sunrise": "2027-01-01T12:19:00.000Z",
-        "sunset": "2027-01-01T21:39:00.000Z"
-      },
-      {
-        "date": "2027-01-02",
-        "highC": 3.3,
-        "lowC": -0.8,
-        "precipitationProbability": 16,
-        "condition": {
-          "code": 51,
-          "label": "Drizzle",
-          "icon": "drizzle"
         },
         "sunrise": "2027-01-02T12:19:00.000Z",
         "sunset": "2027-01-02T21:39:00.000Z"
       },
       {
         "date": "2027-01-03",
-        "highC": 5,
-        "lowC": -2.1,
+        "highC": 2.6,
+        "lowC": -1.9,
         "precipitationProbability": 1,
         "condition": {
           "code": 0,
@@ -82,8 +69,8 @@
       },
       {
         "date": "2027-01-04",
-        "highC": 6.9,
-        "lowC": 0.4,
+        "highC": 6.7,
+        "lowC": 0.5,
         "precipitationProbability": 0,
         "condition": {
           "code": 0,
@@ -95,8 +82,8 @@
       },
       {
         "date": "2027-01-05",
-        "highC": 6.9,
-        "lowC": 1.7,
+        "highC": 6.7,
+        "lowC": 1.4,
         "precipitationProbability": 0,
         "condition": {
           "code": 3,
@@ -108,9 +95,9 @@
       },
       {
         "date": "2027-01-06",
-        "highC": 7.3,
-        "lowC": 3.1,
-        "precipitationProbability": 19,
+        "highC": 8,
+        "lowC": 2.9,
+        "precipitationProbability": 13,
         "condition": {
           "code": 3,
           "label": "Overcast",
@@ -118,6 +105,19 @@
         },
         "sunrise": "2027-01-06T12:19:00.000Z",
         "sunset": "2027-01-06T21:43:00.000Z"
+      },
+      {
+        "date": "2027-01-07",
+        "highC": 8,
+        "lowC": 4.2,
+        "precipitationProbability": 23,
+        "condition": {
+          "code": 51,
+          "label": "Drizzle",
+          "icon": "drizzle"
+        },
+        "sunrise": "2027-01-07T12:19:00.000Z",
+        "sunset": "2027-01-07T21:44:00.000Z"
       }
     ]
   }
